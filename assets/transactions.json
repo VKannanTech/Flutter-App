@@ -1,0 +1,6 @@
+[
+  {"id": "1", "name": "Grocery Purchase", "amount": 50.00, "date": "2025-09-01", "status": "Pending"},
+  {"id": "2", "name": "Salary Deposit", "amount": 2000.00, "date": "2025-09-02", "status": "Completed"},
+  {"id": "3", "name": "Utility Bill", "amount": 100.00, "date": "2025-09-03", "status": "Flagged for Review"},
+  {"id": "4", "name": "Online Subscription", "amount": 15.00, "date": "2025-09-04", "status": "Pending"}
+]
